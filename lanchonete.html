@@ -24,7 +24,7 @@
         }
 
         function calculaTroco(valorPago, valorTotal) {
-            return valorPago = (valorTotal - valorPago);
+            return valorPago = (valorPago - valorTotal);
         }
 
         function pulalinha() {
@@ -36,10 +36,10 @@
             pulalinha();
         }
 
-        let nome = prompt('Qual é o nome do cliente?');
-        let qtdCoxinha = prompt(nome + ', quantas coxinhas você quer?');
-        let qtdSuco = prompt(nome + ', quantos sucos você quer?');
-        let qtdPaoQueijo = prompt(nome + ', quantos pães de queijo você quer?');
+        let nomeCliente = prompt('Qual é o nome do cliente?');
+        let qtdCoxinha = prompt(nomeCliente + ', quantas coxinhas você quer?');
+        let qtdSuco = prompt(nomeCliente + ', quantos sucos você quer?');
+        let qtdPaoQueijo = prompt(nomeCliente + ', quantos pães de queijo você quer?');
 
         let totalCoxinha = calculaSubtotal(precoCoxinha, qtdCoxinha);
         let totalSuco = calculaSubtotal(precoSuco, qtdSuco);
@@ -49,11 +49,26 @@
 
         let totalComDesconto = aplicaDesconto(total, 20);
 
-        let valorPago = prompt('A conta com o desconto deu: ' + totalComDesconto + 'reais. Quanto o cliente vai pagar?');
+        let valorPago = prompt('A conta com o desconto deu: ' + totalComDesconto + ' reais. Quanto o cliente vai pagar?');
 
         let troco = calculaTroco(valorPago, totalComDesconto);
 
-        mostra()
+        mostra('Pedido de ' + nomeCliente);
+        pulalinha();
+        mostra('Coxinhas: R$ ' + totalCoxinha);
+        pulalinha();
+        mostra('Sucos: R$ ' + totalSuco);
+        pulalinha();
+        mostra('pães de queijo: R$ ' + totalPaoqueijo);
+        pulalinha();
+        mostra('Total do pedido: R$ ' + total);
+        pulalinha();
+        mostra('Total com 20% de desconto: R$ ' + totalComDesconto);
+        pulalinha();
+        mostra('Valor pago: R$ ' + valorPago);
+        pulalinha();
+        mostra('Troco: R$ ' + troco);
+        pulalinha();
     </script>
 </body>
 
