@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanchonete</title>
+
+</head>
+
+<body>
+    <script>
+
+        let precoCoxinha = 7
+        let precoSuco = 6
+        let precoPaoQueijo = 3.5
+
+        function calculaSubtotal(preco, quantidade) {
+            return preco = (preco * quantidade);
+        }
+
+        function aplicaDesconto(valor, percentual) {
+            return valor - (valor * percentual / 100);
+        }
+
+        function calculaTroco(valorPago, valorTotal) {
+            return valorPago = (valorTotal - valorPago);
+        }
+
+        function pulalinha() {
+            document.write('<br>' + '<br>');
+        }
+
+        function mostra(GatoAbacate) {
+            document.write(GatoAbacate);
+            pulalinha();
+        }
+
+        let nome = prompt('Qual é o nome do cliente?');
+        let qtdCoxinha = prompt(nome + ', quantas coxinhas você quer?');
+        let qtdSuco = prompt(nome + ', quantos sucos você quer?');
+        let qtdPaoQueijo = prompt(nome + ', quantos pães de queijo você quer?');
+
+        let totalCoxinha = calculaSubtotal(precoCoxinha, qtdCoxinha);
+        let totalSuco = calculaSubtotal(precoSuco, qtdSuco);
+        let totalPaoqueijo = calculaSubtotal(precoPaoQueijo, qtdPaoQueijo);
+
+        let total = (totalCoxinha + totalPaoqueijo + totalSuco);
+
+        let totalComDesconto = aplicaDesconto(total, 20);
+
+        let valorPago = prompt('A conta com o desconto deu: ' + totalComDesconto + 'reais. Quanto o cliente vai pagar?');
+
+        let troco = calculaTroco(valorPago, totalComDesconto);
+
+        mostra()
+    </script>
+</body>
+
+</html>
